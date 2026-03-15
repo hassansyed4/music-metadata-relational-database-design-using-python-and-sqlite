@@ -30,7 +30,7 @@ The goal is to transform raw CSV data into a properly structured relational data
 - SQL
 - CSV data processing
 
-## Database Schema
+## Overview of Database Schema
 
 ```sql
 CREATE TABLE Artist (
